@@ -2,7 +2,6 @@
 
 Unsupervised learning project that groups countries into development levels using health, economic, technology and demographic indicators, deployed as a Streamlit app.
 
-![App screenshot](screenshot.png)
 
 ## Overview
 - **Data:** World development indicators, 2,704 records across 208 countries (13 years each). Source: [add link]
