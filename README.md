@@ -4,7 +4,7 @@ Unsupervised learning project that groups countries into development levels usin
 
 
 ## Overview
-- **Data:** World development indicators, 2,704 records across 208 countries (13 years each). Source: [add link]
+- **Data:** World development indicators, 2,704 records across 208 countries (13 years each). 
 - **Pipeline:** cleaning → per-capita features → log transform → RobustScaler → PCA → KMeans
 - **Output:** each country is assigned to one of four groups: Underdeveloped, Developing, High-Income Small States, Developed
 
@@ -12,7 +12,7 @@ Unsupervised learning project that groups countries into development levels usin
 1. Removed columns with 30–93% missing values (Ease of Business, Business Tax Rate, Hours to do Tax, and others) because median-filling them distorted scaling.
 2. Converted total GDP, CO2, energy and tourism to per-capita values so large countries don't dominate.
 3. Log-transformed skewed features and scaled with RobustScaler.
-4. Reduced to [9] principal components (95% variance) with PCA.
+4. Reduced to 9 principal components (95% variance) with PCA.
 5. Chose K=4 from the elbow curve and silhouette scores (K=3: 0.281, K=4: 0.306, K=5: 0.247).
 
 ## Results
@@ -34,7 +34,7 @@ Cluster profiles (mean values):
 
 ## Run Locally
 ```bash
-git clone https://github.com/[your-username]/global-development-clustering.git
+git clone https://github.com/nuzhatt05/global-development-clustering.git
 cd global-development-clustering
 pip install -r requirements.txt
 streamlit run app.py
